@@ -1,3 +1,8 @@
+.wipBadge {
+  color: #cc6600;
+  font-style: italic;
+}
+
 .root {
   display: flex;
   flex-direction: column;

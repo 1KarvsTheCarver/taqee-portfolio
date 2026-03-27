@@ -10,7 +10,7 @@ const LEFT_ITEMS = [
 ];
 
 const RIGHT_ITEMS = [
-  { label: 'LinkedIn',   icon: '/icons/linkedin.svg',  href: 'https://linkedin.com/in/taqee-moore' },
+  { label: 'LinkedIn',   icon: '/icons/linkedin.svg',  href: 'https://www.linkedin.com/in/taqee-moore-241956151/' },
   { label: 'GitHub',     icon: '/icons/github.svg',    href: 'https://github.com/1KarvsTheCarver' },
 ];
 
