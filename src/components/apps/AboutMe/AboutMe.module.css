@@ -1,0 +1,180 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #c0c0c0;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+}
+
+.menuBar {
+  display: flex;
+  padding: 2px 4px;
+  border-bottom: 1px solid #808080;
+  flex-shrink: 0;
+}
+
+.menuItem {
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.menuItem:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.profile {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.avatarBox {
+  width: 64px;
+  height: 64px;
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #c0c0c0;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.title {
+  color: #000080;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+
+.detail {
+  font-size: 11px;
+  color: #404040;
+}
+
+.separator {
+  border-top: 1px solid #808080;
+  border-bottom: 1px solid #ffffff;
+  margin: 6px 0;
+}
+
+.section {
+  padding: 4px 0;
+}
+
+.sectionLabel {
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: #000080;
+}
+
+.summaryText {
+  line-height: 1.5;
+  color: #000;
+}
+
+.listBox {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  background: #ffffff;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.listRow {
+  display: flex;
+  gap: 6px;
+  padding: 2px 4px;
+}
+
+.listRow:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.listBullet {
+  color: #000080;
+  flex-shrink: 0;
+}
+
+.listRow:hover .listBullet {
+  color: #ffffff;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.skillGroup {
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.skillGroupLabel {
+  font-weight: bold;
+  color: #000080;
+  padding: 2px 4px 4px;
+  border-bottom: 1px solid #c0c0c0;
+  margin-bottom: 2px;
+}
+
+.certNote {
+  color: #808080;
+  font-style: italic;
+}
+
+.certRow {
+  display: flex;
+  gap: 8px;
+  padding: 3px 4px;
+  align-items: center;
+}
+
+.certIcon {
+  color: #008000;
+  font-weight: bold;
+}
+
+.statusBar {
+  border-top: 2px solid #808080;
+  padding: 2px 8px;
+  font-size: 11px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,131 @@
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30px;
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 2px 4px;
+  gap: 4px;
+  z-index: 5000;
+  box-shadow: 0 -1px 0 #808080;
+}
+
+.startBtn {
+  height: 22px;
+  padding: 0 8px 0 4px;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  background: #c0c0c0;
+  color: #000;
+  cursor: pointer;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.startActive {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+  padding-top: 1px;
+  padding-left: 6px;
+}
+
+.startLogo {
+  width: 16px;
+  height: 16px;
+}
+
+.divider {
+  width: 1px;
+  height: 22px;
+  border-left: 1px solid #808080;
+  border-right: 1px solid #ffffff;
+  margin: 0 2px;
+  flex-shrink: 0;
+}
+
+.windowBtns {
+  flex: 1;
+  display: flex;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.windowBtn {
+  height: 22px;
+  min-width: 100px;
+  max-width: 160px;
+  padding: 0 6px;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  background: #c0c0c0;
+  color: #000;
+  cursor: pointer;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  text-align: left;
+  overflow: hidden;
+}
+
+.windowBtnActive {
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-bottom: 1px solid #dfdfdf;
+  border-right: 1px solid #dfdfdf;
+  background: #b8b8b8;
+}
+
+.windowBtnIcon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.windowBtnLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-bottom: 1px solid #ffffff;
+  border-right: 1px solid #ffffff;
+  padding: 2px 6px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.trayIcon {
+  width: 14px;
+  height: 14px;
+}
+
+.clock {
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  white-space: nowrap;
+}

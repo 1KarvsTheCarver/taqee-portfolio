@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#c0c0c0"/>
+  <circle cx="32" cy="22" r="12" fill="#808080"/>
+  <path d="M8 60 Q8 42 32 42 Q56 42 56 60Z" fill="#808080"/>
+  <text x="32" y="26" font-size="14" fill="white" text-anchor="middle" font-weight="bold">TM</text>
+</svg>

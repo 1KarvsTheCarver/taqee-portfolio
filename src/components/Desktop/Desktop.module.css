@@ -1,0 +1,145 @@
+.desktop {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  /* Win97/98 "Clouds" wallpaper — CSS recreation */
+  background-color: #7ec2ea;
+  background-image:
+    /* === CLOUD MASS 1 — upper left === */
+    radial-gradient(ellipse 220px 140px at 18% 24%, #fff 0%, #fff 45%, rgba(255,255,255,0.4) 70%, transparent 85%),
+    radial-gradient(ellipse 160px 110px at 10% 30%, #fff 0%, #fff 40%, rgba(255,255,255,0.3) 65%, transparent 82%),
+    radial-gradient(ellipse 130px  90px at 27% 20%, #fff 0%, #fff 38%, rgba(255,255,255,0.3) 62%, transparent 80%),
+    radial-gradient(ellipse 100px  70px at 32% 30%, #fff 0%, #fff 35%, rgba(255,255,255,0.25) 58%, transparent 78%),
+
+    /* === CLOUD MASS 2 — top center-right === */
+    radial-gradient(ellipse 200px 130px at 58% 18%, #fff 0%, #fff 42%, rgba(255,255,255,0.4) 68%, transparent 84%),
+    radial-gradient(ellipse 150px 100px at 68% 14%, #fff 0%, #fff 40%, rgba(255,255,255,0.3) 64%, transparent 80%),
+    radial-gradient(ellipse 120px  80px at 50% 24%, #fff 0%, #fff 36%, rgba(255,255,255,0.25) 60%, transparent 78%),
+    radial-gradient(ellipse  90px  65px at 74% 24%, #fff 0%, #fff 34%, rgba(255,255,255,0.22) 58%, transparent 76%),
+
+    /* === CLOUD MASS 3 — far right === */
+    radial-gradient(ellipse 180px 120px at 90% 32%, #fff 0%, #fff 40%, rgba(255,255,255,0.35) 65%, transparent 82%),
+    radial-gradient(ellipse 130px  90px at 96% 22%, #fff 0%, #fff 38%, rgba(255,255,255,0.28) 62%, transparent 79%),
+    radial-gradient(ellipse 100px  70px at 84% 40%, #fff 0%, #fff 34%, rgba(255,255,255,0.22) 58%, transparent 76%),
+
+    /* === CLOUD MASS 4 — center left === */
+    radial-gradient(ellipse 190px 120px at 15% 58%, #fff 0%, #fff 40%, rgba(255,255,255,0.35) 65%, transparent 82%),
+    radial-gradient(ellipse 140px  90px at  6% 65%, #fff 0%, #fff 36%, rgba(255,255,255,0.28) 60%, transparent 78%),
+    radial-gradient(ellipse 110px  75px at 24% 62%, #fff 0%, #fff 34%, rgba(255,255,255,0.22) 58%, transparent 76%),
+
+    /* === CLOUD MASS 5 — center === */
+    radial-gradient(ellipse 230px 140px at 52% 55%, #fff 0%, #fff 42%, rgba(255,255,255,0.38) 66%, transparent 83%),
+    radial-gradient(ellipse 160px 110px at 62% 48%, #fff 0%, #fff 40%, rgba(255,255,255,0.30) 63%, transparent 80%),
+    radial-gradient(ellipse 120px  80px at 43% 62%, #fff 0%, #fff 36%, rgba(255,255,255,0.24) 60%, transparent 77%),
+    radial-gradient(ellipse  95px  65px at 68% 60%, #fff 0%, #fff 33%, rgba(255,255,255,0.20) 57%, transparent 75%),
+
+    /* === CLOUD MASS 6 — lower right === */
+    radial-gradient(ellipse 200px 110px at 82% 72%, #fff 0%, #fff 38%, rgba(255,255,255,0.32) 62%, transparent 80%),
+    radial-gradient(ellipse 140px  85px at 90% 80%, #fff 0%, #fff 34%, rgba(255,255,255,0.24) 58%, transparent 76%),
+    radial-gradient(ellipse 110px  70px at 74% 78%, #fff 0%, #fff 32%, rgba(255,255,255,0.20) 56%, transparent 74%),
+
+    /* === CLOUD MASS 7 — lower left === */
+    radial-gradient(ellipse 170px 100px at 28% 82%, #fff 0%, #fff 36%, rgba(255,255,255,0.30) 60%, transparent 78%),
+    radial-gradient(ellipse 120px  75px at 18% 88%, #fff 0%, #fff 32%, rgba(255,255,255,0.22) 56%, transparent 74%);
+}
+
+.logoWatermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.logoWatermarkImg {
+  width: 96px;
+  height: 96px;
+  filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.35));
+}
+
+.logoWatermarkText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+
+.logoWatermarkMicrosoft {
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: normal;
+  color: #111;
+  letter-spacing: 0.5px;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+}
+
+.logoWatermarkWindows {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 52px;
+  font-weight: bold;
+  color: #111;
+  letter-spacing: -1px;
+  text-shadow: 1px 1px 0 rgba(255,255,255,0.5), 2px 2px 4px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.logoWatermark97 {
+  font-size: 52px;
+  font-weight: bold;
+  color: #111;
+}
+
+.icons {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 72px;
+  padding: 4px;
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.icon:hover {
+  border-color: rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.1);
+}
+
+.iconSelected {
+  border-color: #ffffff !important;
+  background: rgba(0,0,128,0.5) !important;
+}
+
+.iconImg {
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+}
+
+.iconLabel {
+  color: #ffffff;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  text-align: center;
+  text-shadow: 1px 1px 0 rgba(0,0,0,0.9), -1px -1px 0 rgba(0,0,0,0.5), 0 2px 4px rgba(0,0,0,0.7);
+  line-height: 1.2;
+  word-break: break-word;
+}

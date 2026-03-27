@@ -1,0 +1,183 @@
+.screen {
+  width: 100vw;
+  height: 100vh;
+  background: #3a6ea5;
+  display: flex;
+  flex-direction: column;
+  /* Subtle scanline texture */
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.03) 2px,
+    rgba(0,0,0,0.03) 4px
+  );
+}
+
+.topBar {
+  height: 8px;
+  background: linear-gradient(to right, #1a3a6a, #5090d0, #1a3a6a);
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-right: 40px;
+  gap: 4px;
+}
+
+.brandLogo {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 8px;
+}
+
+.brandText {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.brandWindows {
+  color: #ffffff;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 28px;
+  font-style: italic;
+}
+
+.brand97 {
+  color: #ff8800;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.brandSub {
+  color: #c0d8f0;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.vDivider {
+  width: 1px;
+  height: 200px;
+  background: linear-gradient(to bottom, transparent, #ffffff, transparent);
+  opacity: 0.3;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 40px;
+  gap: 20px;
+}
+
+.instruction {
+  color: #ffffff;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 12px;
+}
+
+.userBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: 2px solid transparent;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 0;
+}
+
+.userBtn:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.3);
+}
+
+.userBtnActive {
+  background: rgba(255,255,255,0.2);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border: 2px solid #ffffff;
+  overflow: hidden;
+  background: #c0c0c0;
+  flex-shrink: 0;
+}
+
+.avatarImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.userName {
+  color: #ffffff;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.userTitle {
+  color: #c0d8f0;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+}
+
+.bottomBar {
+  height: 40px;
+  background: linear-gradient(to right, #1a3a6a, #3a6ea5);
+  border-top: 2px solid rgba(255,255,255,0.2);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  justify-content: space-between;
+}
+
+.bottomBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.bottomBtn:hover {
+  text-decoration: underline;
+}
+
+.bottomBtnIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.bottomRight {
+  color: #c0d8f0;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+}

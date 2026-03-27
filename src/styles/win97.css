@@ -1,0 +1,211 @@
+/* =============================================
+   Windows 97/98 Design System
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+:root {
+  --gray: #c0c0c0;
+  --dark-gray: #808080;
+  --darker-gray: #404040;
+  --light-gray: #dfdfdf;
+  --white: #ffffff;
+  --black: #000000;
+  --navy: #000080;
+  --blue: #0000aa;
+  --title-active-start: #000080;
+  --title-active-end: #1084d0;
+  --title-inactive: #808080;
+  --title-text: #ffffff;
+  --desktop-teal: #008080;
+  --selection: #000080;
+  --selection-text: #ffffff;
+  --font: 'MS Sans Serif', 'Microsoft Sans Serif', Arial, sans-serif;
+  --font-mono: 'Courier New', monospace;
+  --font-pixel: 'VT323', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font);
+  font-size: 11px;
+  background: var(--desktop-teal);
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ---- Bevel Utilities ---- */
+.raised {
+  border-top: 2px solid var(--white);
+  border-left: 2px solid var(--white);
+  border-bottom: 2px solid var(--dark-gray);
+  border-right: 2px solid var(--dark-gray);
+}
+
+.raised-outer {
+  border-top: 2px solid var(--light-gray);
+  border-left: 2px solid var(--light-gray);
+  border-bottom: 2px solid var(--darker-gray);
+  border-right: 2px solid var(--darker-gray);
+}
+
+.sunken {
+  border-top: 2px solid var(--dark-gray);
+  border-left: 2px solid var(--dark-gray);
+  border-bottom: 2px solid var(--white);
+  border-right: 2px solid var(--white);
+}
+
+.sunken-field {
+  border-top: 1px solid var(--darker-gray);
+  border-left: 1px solid var(--darker-gray);
+  border-bottom: 1px solid var(--light-gray);
+  border-right: 1px solid var(--light-gray);
+  outline: 1px solid var(--dark-gray);
+  outline-offset: -2px;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  font-family: var(--font);
+  font-size: 11px;
+  background: var(--gray);
+  color: var(--black);
+  padding: 3px 12px;
+  min-width: 75px;
+  height: 23px;
+  cursor: pointer;
+  border-top: 2px solid var(--white);
+  border-left: 2px solid var(--white);
+  border-bottom: 2px solid var(--dark-gray);
+  border-right: 2px solid var(--dark-gray);
+  outline: 1px solid var(--black);
+  outline-offset: -3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.btn:active {
+  border-top: 2px solid var(--dark-gray);
+  border-left: 2px solid var(--dark-gray);
+  border-bottom: 2px solid var(--white);
+  border-right: 2px solid var(--white);
+  padding: 4px 11px 2px 13px;
+}
+
+.btn:focus {
+  outline: 1px dotted var(--black);
+  outline-offset: -4px;
+}
+
+.btn-default {
+  outline: 2px solid var(--black);
+  outline-offset: -3px;
+}
+
+/* ---- Text Input ---- */
+.input-field {
+  font-family: var(--font);
+  font-size: 11px;
+  background: var(--white);
+  color: var(--black);
+  padding: 2px 4px;
+  height: 21px;
+  border-top: 2px solid var(--dark-gray);
+  border-left: 2px solid var(--dark-gray);
+  border-bottom: 2px solid var(--white);
+  border-right: 2px solid var(--white);
+  outline: 1px solid var(--black);
+  outline-offset: -3px;
+  width: 100%;
+}
+
+.input-field:focus {
+  outline: 1px solid var(--black);
+}
+
+textarea.input-field {
+  height: auto;
+  resize: none;
+  padding: 4px;
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+::-webkit-scrollbar-track {
+  background: var(--light-gray);
+  border: 1px solid var(--dark-gray);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gray);
+  border-top: 2px solid var(--white);
+  border-left: 2px solid var(--white);
+  border-bottom: 2px solid var(--dark-gray);
+  border-right: 2px solid var(--dark-gray);
+}
+::-webkit-scrollbar-button {
+  background: var(--gray);
+  border-top: 2px solid var(--white);
+  border-left: 2px solid var(--white);
+  border-bottom: 2px solid var(--dark-gray);
+  border-right: 2px solid var(--dark-gray);
+  height: 16px;
+  width: 16px;
+}
+
+/* ---- Group Box ---- */
+.group-box {
+  border: 1px solid var(--dark-gray);
+  border-top: none;
+  padding: 8px;
+  position: relative;
+  margin-top: 8px;
+}
+.group-box-label {
+  position: absolute;
+  top: -8px;
+  left: 8px;
+  background: var(--gray);
+  padding: 0 4px;
+  font-size: 11px;
+}
+
+/* ---- Separator ---- */
+.separator {
+  border: none;
+  border-top: 1px solid var(--dark-gray);
+  border-bottom: 1px solid var(--white);
+  margin: 4px 0;
+}
+
+/* ---- Tooltip ---- */
+.tooltip {
+  position: absolute;
+  background: #ffffe1;
+  border: 1px solid var(--black);
+  padding: 2px 4px;
+  font-size: 11px;
+  pointer-events: none;
+  z-index: 9999;
+  white-space: nowrap;
+}
+
+/* ---- Selection ---- */
+::selection {
+  background: var(--selection);
+  color: var(--selection-text);
+}

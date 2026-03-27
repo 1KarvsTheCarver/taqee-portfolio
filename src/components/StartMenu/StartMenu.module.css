@@ -1,0 +1,173 @@
+.menu {
+  position: fixed;
+  bottom: 30px;
+  left: 0;
+  width: 380px;
+  background: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  z-index: 4999;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+}
+
+.banner {
+  background: linear-gradient(to bottom, #000080, #1084d0);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 8px;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.bannerBold {
+  color: #ffffff;
+  font-weight: bold;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+}
+
+.bannerLight {
+  color: #a0c0e0;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+}
+
+.body {
+  display: flex;
+  margin-left: 24px;
+  min-height: 260px;
+}
+
+.left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+}
+
+.leftItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+}
+
+.leftItem:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.leftItem:hover .leftSub {
+  color: #c0d0ff;
+}
+
+.leftIcon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.leftText {
+  display: flex;
+  flex-direction: column;
+}
+
+.leftLabel {
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.leftSub {
+  font-size: 10px;
+  color: #404040;
+}
+
+.divider {
+  width: 1px;
+  background: #808080;
+  margin: 4px 0;
+}
+
+.right {
+  width: 140px;
+  padding: 4px 0;
+  border-left: 1px solid #808080;
+  display: flex;
+  flex-direction: column;
+}
+
+.rightItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  text-decoration: none;
+  color: #000;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+}
+
+.rightItem:hover {
+  background: #000080;
+  color: #ffffff;
+}
+
+.rightIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.footer {
+  border-top: 1px solid #808080;
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 4px 8px;
+  margin-left: 24px;
+  background: #c0c0c0;
+}
+
+.footerBtn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  font-family: 'MS Sans Serif', Arial, sans-serif;
+  font-size: 11px;
+  background: #c0c0c0;
+  color: #000;
+  cursor: pointer;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-bottom: 2px solid #404040;
+  border-right: 2px solid #404040;
+}
+
+.footerBtn:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-bottom: 2px solid #ffffff;
+  border-right: 2px solid #ffffff;
+}
+
+.footerIcon {
+  width: 16px;
+  height: 16px;
+}
