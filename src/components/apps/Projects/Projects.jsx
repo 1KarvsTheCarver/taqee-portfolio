@@ -36,6 +36,17 @@ const PROJECTS = [
     url: null,
   },
   {
+    id: 'tasktracker',
+    icon: '/icons/projects.svg',
+    name: 'Personal Task & Budget Tracker',
+    type: 'Full-Stack — ASP.NET Core / C#',
+    date: '2026',
+    status: null,
+    desc: 'Full-stack web app for managing tasks and tracking associated costs. Features task CRUD with priority and due dates, multi-line budget tracking (labor, materials, software, travel), AJAX live search, overdue detection, and a summary dashboard. Built with N-tier architecture, Repository pattern, stored procedures, and full unit test coverage.',
+    tags: ['C#', '.NET 10', 'ASP.NET Core MVC', 'Entity Framework', 'SQL Server', 'xUnit'],
+    url: null,
+  },
+  {
     id: 'pirate-portfolio',
     icon: '/icons/projects.svg',
     name: 'Pirate Map Portfolio',
