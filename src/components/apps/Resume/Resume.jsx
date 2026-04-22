@@ -49,6 +49,23 @@ export default function Resume() {
           </div>
 
           <div className={styles.section}>
+            <div className={styles.sectionTitle}>KEY SKILLS</div>
+            <div className={styles.sectionLine} />
+            <ul className={styles.list}>
+              <li>IT Support (Tier 1–2): Help Desk, Ticketing, Escalation Handling</li>
+              <li>CRM &amp; Ticketing Systems (ServiceNow, ConnectWise, Salesforce, Jira)</li>
+              <li>Shopify E-Commerce Development &amp; Store Management</li>
+              <li>Printify Integration &amp; Product Catalog Management</li>
+              <li>Telegram Bot Development Support (Frontend/UI, QA, Coordination)</li>
+              <li>Microsoft 365 | Azure AD | Okta IAM | Google Workspace</li>
+              <li>Windows OS (7/10/11) | macOS | iOS | Android</li>
+              <li>Remote Collaboration (Teams, Zoom, Slack, Email)</li>
+              <li>Client Communication &amp; Documentation</li>
+              <li>Weekend &amp; Evening Availability</li>
+            </ul>
+          </div>
+
+          <div className={styles.section}>
             <div className={styles.sectionTitle}>PROFESSIONAL EXPERIENCE</div>
             <div className={styles.sectionLine} />
 
@@ -56,19 +73,21 @@ export default function Resume() {
               <div className={styles.jobTitle}>Freelance Web Developer & Digital Consultant</div>
               <div className={styles.jobMeta}>Self-Employed — Remote &nbsp;|&nbsp; Late 2025 – Present</div>
               <ul className={styles.list}>
-                <li>Developed and manage a live Shopify storefront (shujaacollective.store), handling Printify product integration and storefront configuration.</li>
-                <li>Collaborated with Helm Bots on Telegram-based bot projects: frontend/UI, QA testing, project coordination.</li>
-                <li>Provide ongoing maintenance, product updates, and client communication.</li>
+                <li>Developed and currently manage a live Shopify e-commerce storefront (shujaacollective.store) for a social media content creator brand, handling Printify product integration, catalog management, and storefront configuration.</li>
+                <li>Collaborated with the Helm Bots development team on Telegram-based bot and app projects, contributing to frontend/UI work, QA testing, and project coordination.</li>
+                <li>Provide ongoing website maintenance, product updates, and client communication to ensure a seamless and consistent customer experience.</li>
               </ul>
             </div>
 
             <div className={styles.job}>
-              <div className={styles.jobTitle}>IT Engineer — Offboarding & Access Management</div>
+              <div className={styles.jobTitle}>IT Engineer — Offboarding & Access Management Focus</div>
               <div className={styles.jobMeta}>Business System Solutions — Remote &nbsp;|&nbsp; Dec 2023 – Sept 2024</div>
               <ul className={styles.list}>
-                <li>Managed full offboarding across dozens of clients; deactivated accounts in M365 and Azure AD.</li>
-                <li>Provided phone/chat technical support for Windows, M365, and Cisco VPN.</li>
-                <li>Maintained accurate records in ConnectWise; removed access to Salesforce, Slack, Zoom, Google Workspace.</li>
+                <li>Managed full offboarding process for employees and contractors across dozens of client companies, executing account deactivations in Microsoft 365 Admin Center and Azure AD.</li>
+                <li>Provided phone- and chat-based technical support for Windows systems, Microsoft 365, and Cisco VPN configuration.</li>
+                <li>Maintained accurate records in ConnectWise and internal databases; escalated complex issues per protocol.</li>
+                <li>Removed system access to third-party tools including Salesforce, Slack, Zoom, and Google Workspace based on standardized client playbooks.</li>
+                <li>Worked with professionalism and empathy in handling sensitive offboarding and user transition scenarios.</li>
               </ul>
             </div>
 
@@ -76,9 +95,10 @@ export default function Resume() {
               <div className={styles.jobTitle}>IT Support Specialist</div>
               <div className={styles.jobMeta}>GalaxE.Solutions — Remote &nbsp;|&nbsp; Aug 2022 – Nov 2023</div>
               <ul className={styles.list}>
-                <li>Delivered Tier 1–2 support for enterprise clients via calls and chat.</li>
-                <li>Logged all contacts in ServiceNow CRM with detailed notes.</li>
-                <li>Supported Okta SSO and MFA troubleshooting for cloud/hybrid environments.</li>
+                <li>Delivered Tier 1–2 inbound and outbound support for enterprise clients via calls and chat, resolving login, access, VPN, and system issues.</li>
+                <li>Logged all customer contacts in ServiceNow CRM with detailed notes and proper follow-up steps.</li>
+                <li>Supported Okta SSO and MFA troubleshooting for cloud and hybrid application environments.</li>
+                <li>Contributed to knowledge base documentation and maintained high CSAT scores in a metrics-driven environment.</li>
               </ul>
             </div>
 
@@ -86,8 +106,9 @@ export default function Resume() {
               <div className={styles.jobTitle}>Desktop Support Specialist</div>
               <div className={styles.jobMeta}>Reverie — Hybrid &nbsp;|&nbsp; May 2021 – Mar 2022</div>
               <ul className={styles.list}>
-                <li>Installed and supported endpoints across macOS and Windows for new hires and departing staff.</li>
-                <li>Managed user imaging, backups, account provisioning within ITIL framework.</li>
+                <li>Installed and supported endpoint devices across macOS and Windows platforms for new hires and departing staff.</li>
+                <li>Assisted with Salesforce access and activity logging; managed user imaging, backups, and account provisioning.</li>
+                <li>Resolved IT tickets within the ITIL framework, prioritizing quick turnaround and thorough documentation.</li>
               </ul>
             </div>
           </div>
@@ -97,7 +118,16 @@ export default function Resume() {
             <div className={styles.sectionLine} />
             <ul className={styles.list}>
               <li>PerScholas — IT Support &amp; Systems Administration</li>
-              <li>Western Governors University — B.S. Software Engineering (In Progress)</li>
+              <li>Western Governors University — B.S. Software Engineering</li>
+            </ul>
+          </div>
+
+          <div className={styles.section}>
+            <div className={styles.sectionTitle}>ADDITIONAL DETAILS</div>
+            <div className={styles.sectionLine} />
+            <ul className={styles.list}>
+              <li><strong>Availability:</strong> Available for evenings, weekends, and holidays – including on-call Saturdays &amp; Sundays (EST hours)</li>
+              <li><strong>Languages:</strong> English (Fluent), Arabic (Conversational)</li>
             </ul>
           </div>
         </div>
